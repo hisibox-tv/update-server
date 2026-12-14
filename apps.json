@@ -1,0 +1,14 @@
+{
+  "apps": [
+    {
+      "name": "Пример",
+      "package": "com.example.app",
+      "version": "1.0",
+      "versionCode": 1,
+      "description": "Замените на своё приложение",
+      "url": "https://github.com/hisibox-tv/update-server/releases/download/apps/example.apk",
+      "icon": "https://raw.githubusercontent.com/hisibox-tv/update-server/refs/heads/main/icons/example.png",
+      "md5": "00000000000000000000000000000000"
+    }
+  ]
+}
